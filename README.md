@@ -12,6 +12,7 @@ Previously spent 5+ years at [Mysterium Network](https://mysterium.network) trou
 - **[jkbms-postgresql-grafana](https://github.com/adinetech/jkbms-postgresql-grafana)** — Real-time BLE JK BMS battery telemetry stored in PostgreSQL and visualized in Grafana.
 
 ### Recent Writing
+- [Porting Mainline Linux 7.4 & Ubuntu Server 24.04 to My First Phone (Snapdragon 720G)](https://adinetech.com/blog/mainline-linux-ubuntu-server-snapdragon-720g/)
 - [Reverse-Engineering Oppo's Preloader to Unbrick a Dead Realme 3 Without Paid Tools](https://adinetech.com/blog/reverse-engineering-oppo-preloader-unbrick-realme-3/)
 - [My Own Home Phone Network: Asterisk, an ISP Landline Port, and an Offline Kokoro-82M Voice AI](https://adinetech.com/blog/offline-home-pbx-kokoro/)
 - [Turning a ₹2,500 4G Router Into a Two-Way Telegram SMS Gateway](https://adinetech.com/blog/4g-router-telegram-sms-gateway/)
